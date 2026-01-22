@@ -1,0 +1,19 @@
+.container{
+  display:grid;
+  grid-template-rows: repeat(4,1fr);
+  gap:20px 10px;
+  grid-template-columns: repeat(4,1fr);
+  justify-content:center;
+  align-items: center;
+}
+
+.box{
+  height:100px;
+  width:100px;
+  background-color:skyblue;
+  color: white;
+}
+
+.item1{
+  grid-row:1/3;
+}

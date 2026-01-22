@@ -1,0 +1,461 @@
+body {
+  background-color: black;
+}
+
+.header {
+  display: flex;
+  height: 55px;
+  width:100%;
+  background-color: rgba(00, 00, 00,1);
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  z-index:10;
+}
+
+h6 {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 200;
+  margin-bottom: 0;
+}
+
+.head-1 {
+  display: flex;
+  margin-left: 1rem;
+  height: 100%;
+  /* width:15%; */
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+sup {
+  font-weight: 100;
+  font-size: 13px;
+  opacity: 0.3;
+  margin-left: 2px;
+  margin-top: 50px;
+}
+
+.menu-sub {
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 0;
+  justify-content: center;
+  align-items: center;
+  gap: 0.1rem;
+  cursor: pointer;
+}
+
+.fa-youtube {
+  color: red;
+  font-size: 23px;
+}
+
+
+.fa-bars {
+  /* border:1px solid white; */
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.head-3 {
+  height: 100%;
+  gap: 0.7rem;
+  display: flex;
+  align-items: center;
+  margin-right: 2rem;
+}
+
+.create-video {
+  text-align: center;
+  padding: 5px 0;
+  display: flex;
+  gap: 0;
+  justify-content: space-evenly;
+  align-items: center;
+  border-radius: 50px;
+  height: 66%;
+  width: 100px;
+  cursor: pointer;
+  background-color: rgb(84, 83, 83, 0.3);
+}
+
+.create-video:hover {
+  background-color: rgb(84, 83, 83, 0.7);
+}
+
+.create-video i {
+  color: white;
+  font-weight: 600;
+  font-size: 1.4rem;
+}
+
+.create-video p {
+  margin: 0;
+  color: white;
+  font-weight: 400;
+  margin-bottom: 3px;
+  margin-right: 5px;
+  font-size: 1rem;
+}
+
+.notification {
+  text-align: center;
+  height: 70%;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 40px;
+  color: white;
+  font-size: 1.4rem;
+  background-color: transparent;
+}
+
+.mic {
+  text-align: center;
+  height: 70%;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 40px;
+  padding: 1px;
+  color: white;
+  font-size: 1.5rem;
+  background-color: rgba(84, 83, 83, 0.3);
+}
+
+.mic:hover {
+  background-color: rgb(84, 83, 83, 0.7);
+}
+
+.account {
+  text-align: center;
+  height: 60%;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 35px;
+  margin-left: 0.4rem;
+  color: white;
+  font-size: 1.4rem;
+  background-color: rgb(38, 110, 106);
+}
+
+.notification:hover {
+  background-color: rgba(99, 97, 97, 0.7);
+}
+
+.cancel {
+  background-color: transparent;
+  outline: none;
+  border: none;
+  opacity: 0;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60%;
+  width: 400px;
+  border-radius: 30px 0 0 30px;
+  background-color: #282828;
+}
+
+.Search {
+  height: 100%;
+  margin-left: 8px;
+  width: 85%;
+  color: white;
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+
+.search-bar .fa-magnifying-glass {
+  color: white;
+  margin-left: 8px;
+  opacity: 0;
+}
+
+.opa {
+  opacity: 1;
+}
+
+.fa-x {
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  margin-right: 2px;
+  transform: scaleX(0.9);
+}
+
+.search-bar:focus-within {
+  /* outline: auto; */
+  width: 450px;
+  border: 0.5px solid rgb(59, 165, 231);
+}
+
+.search-icon {
+  cursor: pointer;
+  border-radius: 0 30px 30px 0;
+  font-size: 20px;
+  margin-right: 0.5rem;
+  text-align: center;
+  height: 60%;
+  width: 50px;
+  color: white;
+  background-color: rgb(84, 83, 83, 0.3);
+}
+
+.head-2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  /* flex:1;   THIS IS IMPORTANT */
+}
+
+.nav {
+  position: fixed;
+  display: flex;
+  width: 80px;
+  height: 100%;
+  background-color: black;
+  flex-direction: column;
+  gap: 5px;
+  top:54px;
+}
+
+.Home {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+  height: 70px;
+  color: white;
+  background-color: #28282810;
+  border-radius: 10px;
+  margin-left: 5px;
+}
+
+.Home:hover {
+  background-color: #28282870;
+}
+
+.Home p {
+  margin-top: 0;
+  font-size: 11px;
+}
+
+.Home i {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.Shorts {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+  height: 70px;
+  color: white;
+  background-color: #28282810;
+  border-radius: 10px;
+  margin-left: 5px;
+}
+
+.Shorts:hover {
+  background-color: #28282870;
+}
+
+.Shorts p {
+  margin-top: 0;
+  font-size: 11px;
+}
+
+.Shorts i {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.Subscription {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+  height: 70px;
+  color: white;
+  background-color: #28282810;
+  border-radius: 10px;
+  margin-left: 5px;
+}
+
+.Subscription:hover {
+  background-color: #28282870;
+}
+
+.Subscription p {
+  margin-top: 0;
+  font-size: 11px;
+}
+
+.Subscription i {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.You {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+  height: 70px;
+  color: white;
+  background-color: #28282810;
+  border-radius: 10px;
+  margin-left: 5px;
+}
+
+.You:hover {
+  background-color: #28282870;
+}
+
+.You p {
+  margin-top: 0;
+  font-size: 11px;
+}
+
+.You i {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.upper-body {
+  padding-left: 8px;
+  display: flex;
+  position: fixed;
+  left: 80px;
+  top: 55px;
+  width: 100%;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  background-color: black;
+  height: 50px;
+  gap: 15px;
+  overflow: hidden;
+  z-index:10;
+}
+
+.yt-specific {
+  padding: 3px 8px;
+  display: inline-block;
+  border-radius: 8px;
+  color: white;
+  border: 1px solid none;
+  background-color: #282828;
+}
+
+.main-content {
+ position: absolute;
+    gap: 2.2rem;
+    padding-top: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    left: 80px;
+    top: 105px;
+    height: 100%;
+    width: 94%;
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: start;
+}
+
+.watch{
+  height:220px;
+  border-radius:10px;
+  /* border:1px solid white; */
+  width:380px;
+  content: normal;
+  background-image:url(/assets/card1img.jpeg) ;
+}
+
+.des{
+  padding-top:12px;
+  display: flex;
+  justify-content: start;
+  height:110px;
+  border-radius:0 0 10px 10px;
+  width:380px;
+}
+
+.channel{
+  height:35px;
+  width:40px;
+  border-radius:55%;
+  outline:none;
+  border:none;
+  background-image:url(/assets/card1img.jpeg);
+  background-position:center;
+  background-size: cover;
+}
+
+.main-head{
+  display:flex;
+  flex-direction: column;
+  gap:2px;
+  width:80%;
+  margin-left:9px;
+}
+
+.channel-name ,.Info{
+  height:20px;
+  color:grey;
+  display:flex;
+  flex-direction:row;
+  gap:2px;
+}
+
+.option{
+  display:flex;
+  flex-direction:column;
+  align-items:end;
+  justify-content:flex-start;
+  /* background-color:#28282880; */
+  height:40px;
+  width:40px;
+  border-radius:50%;
+  gap:0.5px;
+  margin-right:5px;
+}
+
+.dot{
+  height:5px;
+  width:5px;
+  border-radius:50%;
+  background-color: white;
+  margin-top:2px;
+}
+
+.small-dot{
+  text-align: center;
+  padding-bottom:10px;
+}
+
+.title{
+  font-weight:500;
+  color: white;
+  margin:0;
+}

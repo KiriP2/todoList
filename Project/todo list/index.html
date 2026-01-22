@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="index.css">
+  <title>TO_DO App</title>
+</head>
+
+<body>
+  <header>
+    <!-- Logo and App Name -->
+    <div class="logo-section">
+      <div class="toggle" id="toggleBtn">>></div>
+      <div class="logo">✓</div>
+      <div class="app-name">TO_DO</div>
+    </div>
+
+    <!-- Links and Button -->
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="#">Team</a>
+      <a href="#">About</a>
+      <button class="signup-btn">Sign Up</button>
+    </div>
+  </header>
+
+  <!-- Background Image for Inbox -->
+  <span class="currentPage">
+    <h1>Inbox</h1>
+  </span>
+  <div class="body">
+    <div class="allTask"></div>
+    <div class="content">
+      <div class="image"><img src="Inbox.png"></div>
+      <p id="Capture">
+        <bold>Capture now, plan later</bold>
+      </p>
+      <div class="InboxInfo">
+        <p>Inbox is your go-to spot for quick task entry. Clear your mind now, organize when you’re ready.</p>
+      </div>
+      <button class="Task"><span class="plus">+</span><span class="Add">Add Task</span></button>
+    </div>
+  </div>
+
+  <div>
+    
+  </div>
+  <!-- Box to add Task -->
+  <div class="mainInbox">
+    <ul class="allTask">
+    </ul>
+    <div class="task-input-container">
+      <div class="input-area">
+        <input type="text" placeholder="Enter your new Task" class="task-input">
+        <input type="text" placeholder="Description" class="task-input2">
+      </div>
+      <div class="task-details-row">
+        <div class="detail-button">
+          <i class="fa-solid fa-calendar"></i>
+          <span>Date</span>
+        </div>
+        <div class="detail-button">
+          <i class="fa-regular fa-flag"></i>
+          <span>Priority</span>
+        </div>
+        <div class="detail-button">
+          <i class="fa-regular fa-alarm-clock"></i>
+          <span>Reminders</span>
+        </div>
+        <div class="detail-button action">
+          ...
+        </div>
+      </div>
+      <hr>
+      <div class="action-row">
+        <div class="project-indicator">
+          <i class="fa-solid fa-inbox"></i>
+          <span>Inbox</span>
+        </div>
+        <button class="cancel-button">Cancel</button>
+        <button class="add-task-button">Add task</button>
+      </div>
+    </div>
+  </div>
+  <script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+#header{
+  display:inline-flex;
+  height:100px;
+  flex-direction: row;
+  justify-content: space-around;
+  width:100%;
+  align-items:center;
+  background-color:rgb(43, 181, 228);
+}
+
+#Delivery{
+  display:inline-flex;
+  flex-direction: row;
+  align-items:center;
+  width:260px;
+  border:2px solid black;
+}
+
+img{
+  height:70px;
+  width:54px;
+  border-radius:50%;
+}
+
+#logo{
+  display: inline-flex;
+  flex-direction: row;
+  justify-content:space-evenly;
+}
+
+#shopping{
+  height:100px;
+  width:50px;
+  border-radius:50%;
+}
+
+#profile{
+  height:100px;
+  width:50px;
+  border-radius:50%;
+}

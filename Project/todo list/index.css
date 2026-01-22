@@ -1,0 +1,432 @@
+   * {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+       font-family: Arial, sans-serif;
+   }
+
+   body {
+       background:whitesmoke
+   }
+
+   /* NAVBAR */
+   header{
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+
+       padding: 12px 40px;
+       padding-left:10px;
+       background-color: #ffffff;
+       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+   }
+
+   /* LOGO + APP NAME */
+   .logo-section {
+       display: flex;
+       align-items: center;
+       gap: 10px;
+   }
+
+   .logo {
+       width: 35px;
+       height: 35px;
+       background-color: #4f46e5;
+       color: white;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       font-weight: bold;
+       border-radius: 8px;
+   }
+
+   .app-name {
+       font-size: 20px;
+       font-weight: bold;
+       color: #333;
+   }
+
+   /* NAV LINKS */
+   .nav-links {
+       display: flex;
+       align-items: center;
+       gap: 25px;
+   }
+
+   .nav-links a {
+       text-decoration: none;
+       color: #555;
+       font-size: 16px;
+   }
+
+   .nav-links a:hover {
+       color: #4f46e5;
+   }
+
+   /* SIGN UP BUTTON */
+   .signup-btn {
+       padding: 8px 18px;
+       background-color: white;
+       color: black;
+       border: 0.5px solid #4f46e5;
+       border-radius: 6px;
+       cursor: pointer;
+       font-size: 14px;
+   }
+
+   .signup-btn:hover {
+       background-color: #4f46e5;
+       color: white;
+       border: none;
+   }
+
+   #toggleBtn{
+     /* font-size:16px; */
+     cursor: pointer;
+     font-weight:600;
+     opacity:0.5;
+     padding:5px;
+     margin-right:5px;
+     border-radius:5px;
+     background-color:rgb(159, 154, 154,0);
+   }
+
+   #toggleBtn:hover{
+    opacity:0.8;
+    background-color:rgb(159, 154, 154,0.3);
+   }
+
+
+   .navbar-links{
+    display: none;
+   }
+
+   .navbar{
+     position:absolute;
+     top:0;
+     background-color:aqua;
+     height:607px;
+     width:250px;
+     display:flex;
+   }
+
+   .top-links{
+     display:flex;
+     flex-direction:row;
+     justify-content:space-between;
+   }
+
+   .body{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   }
+
+   .currentPage h1{
+    text-align:left;
+    padding-left:40px;
+    height:50px;
+    margin-left:20%;
+    margin-top:35px;
+   }
+
+   .content{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:14px;
+    margin-top:30px;
+   }
+  
+   .Task{
+    pointer-events: all;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:3px 4px;
+    border:none;
+    outline: none;
+    border-radius:5px;
+    background-color:#5951ed;
+    cursor: pointer;
+   }
+
+   .Task:hover{
+    background-color:#3a31ea;
+   }
+   
+   .plus{
+    font-size:25px;
+    margin-right:10px;
+    color:white;
+   }
+
+   .Add{
+     color:white;
+     font-weight:bold;
+   }
+
+    #Capture{
+      font-size:20px;
+    }
+
+   .InboxInfo{
+    text-align: center;
+    font-size:16px;
+    height:82px;
+    width:200px;
+    opacity:0.6;
+}
+
+.task-input-container {
+  display:none;
+  flex-direction: column;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  padding: 15px;
+  max-width: 600px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+.task-input {
+  width: 100%;
+  border: none;
+  padding: 5px 0;
+  font-size: 16px;
+  outline: none; /* Remove default focus outline */
+}
+
+.task-input2 {
+  width: 100%;
+  border: none;
+  padding: 5px 0;
+  font-size: 13px;
+  outline: none; /* Remove default focus outline */
+}
+
+.task-details-row, .action-row {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.detail-button {
+  opacity:0.7;
+  display: flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border:0.2px solid rgba(0, 0, 0, 0.1);
+  margin-right: 10px;
+  cursor: pointer;
+  background-color: #f9f9f920;
+  font-size: 12px;
+}
+
+.action{
+    padding:2px 5px;
+    text-align: center;
+    font-size:18px;
+    color:black;
+    font-weight: bold;
+}
+
+.detail-button:hover{
+    background-color: #f5f2f277;
+}
+
+
+.detail-button i {
+  width: 14px;
+  height: 14px;
+  margin-right:5px;
+}
+
+.project-indicator {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  color: #808080;
+  flex-grow: 1; /* Pushes buttons to the right */
+}
+
+.project-indicator i {
+  width: 14px;
+  height: 14px;
+  margin-right: 5px;
+}
+
+hr{
+  margin:10px 0;
+}
+
+.cancel-button, .add-task-button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.cancel-button {
+  background-color: #f2f2f2;
+  color: #333;
+}
+
+.cancel-button:hover{
+  background-color: #cbc9c9;
+  color: #212121;
+}
+
+.add-task-button {
+  background-color: #5951ed; /* Todoist red */
+  color: #fff;
+  font-weight: bold;
+}
+
+.six-dots {
+  display: flex;
+  gap: 2px;
+  cursor: pointer;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.column span {
+  width: 4px;
+  height: 4px;
+  background-color: #555;
+  border-radius: 50%;
+}
+
+
+.allTask{
+  list-style:none;
+}
+
+ .container,.Add-container{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    padding-bottom:6px;
+    width: fit-content;
+  }
+
+  .circle,.Add-circle{
+    text-align: center;
+    padding-top:3px;
+    height: 20px;
+    width: 20px;
+    font-size:12px;
+    color:white;
+    border-radius: 50%;
+    display: inline-block;
+    border:0.3px solid gray;
+  }
+
+  .Add-container{
+    padding-top:0;
+  }
+
+  .Add-circle{
+    font-size:12px;
+    margin-left:21px;
+    /* margin-top:3px; */
+    color:#3a31ea;
+    outline:none;
+    border:none;
+  }
+  
+  .Add-container:hover{
+    cursor: pointer;
+  }
+
+  /* .Add-circle:hover{
+    background-color: #4f46e5;
+    color:white;
+  } */
+
+  .Add-circle i{
+    padding-bottom:10px;
+  }
+
+  .circle:hover{
+    background-color:white;
+    color:rgb(146, 144, 144);
+  }
+
+  .text-content,.Add-text-content{
+    margin: 0;
+    font-family: sans-serif;
+    min-width: 600px;
+  }
+
+  .Add-text-content{
+    font-size:14px;
+    color: #555;
+  }
+
+  /* .Add-text-content:hover{
+    color: #4f46e5;
+  } */
+
+  .icon-btn {
+    cursor: pointer;
+    color: #555;
+    transition: color 0.2s;
+  }
+
+  .icon-btn:hover {
+    color: #000;
+  }
+
+  .mainInbox{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+  }
+
+  .Edit{
+    padding:4px;
+    border-radius:5px;
+    border: none;
+    outline:none;
+  }
+
+  .Edit:hover{
+    background-color:rgba(128, 128, 128, 0.23);
+  }
+
+  .Delete{
+    padding:4px;
+    border-radius:5px;
+    border: none;
+    outline:none;
+  }
+
+  .Delete:hover{
+    background-color:rgba(128, 128, 128, 0.23);
+  }
+
+  .allTask li{
+    display:flex;
+    flex-direction:column;
+  }
+
+  .subContainer{
+    color:rgb(80, 77, 77);
+    font-size:12px;
+    margin-left:64px;
+  }
